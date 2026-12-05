@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeAndPwaProvider } from "@/components/ThemeAndPwaProvider";
 import { AppShell } from "@/components/AppShell";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -47,6 +48,7 @@ export default function RootLayout({
         <ThemeAndPwaProvider>
           <AppShell>{children}</AppShell>
         </ThemeAndPwaProvider>
+        <Analytics />
       </body>
     </html>
   );
