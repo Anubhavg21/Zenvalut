@@ -1,0 +1,19 @@
+{
+  "name": "Zenvault — Private Browser Toolkit",
+  "short_name": "Zenvault",
+  "description": "Everything you need. Nothing leaves your device. 100% client-side PDF, Image, Data, Developer, Media, and Security tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#6366f1",
+  "orientation": "any",
+  "categories": ["productivity", "utilities", "developer"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

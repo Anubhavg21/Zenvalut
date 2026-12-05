@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/page": "app/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/tools/[slug]/page": "app/tools/[slug]/page.js"
+}

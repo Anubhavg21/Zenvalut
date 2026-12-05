@@ -1,0 +1,1 @@
+(()=>{"use strict";self.onmessage=async e=>{let t=e.data;try{let e={};for(let r of t.algorithms){let s=await crypto.subtle.digest(r,t.buffer);e[r]=Array.from(new Uint8Array(s)).map(e=>e.toString(16).padStart(2,"0")).join("")}self.postMessage({id:t.id,ok:!0,hashes:e})}catch(e){self.postMessage({id:t.id,ok:!1,error:e instanceof Error?e.message:"Hashing failed"})}}})(),_N_E={};
